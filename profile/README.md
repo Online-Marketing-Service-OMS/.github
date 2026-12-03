@@ -3,10 +3,13 @@
 **Online Marketing Service (OMS IT™)** is a Bangladesh-based AI and software engineering organization building intelligent systems, digital platforms, automation, web/API infrastructure, research-driven products, and security-conscious technology solutions.
 
 > **OpenAI Select Partner:** OMS IT holds organization-level **OpenAI Select Partner** status through the **OpenAI Partner Network**.  
-> **Public partner-status record:** [OPENAI_SELECT_PARTNER.md](../OPENAI_SELECT_PARTNER.md)
+> **Public partner-status record:** [OPENAI_SELECT_PARTNER.md](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md)
 
 **Official website:** https://omsitbd.com  
 **Technology:** https://omsitbd.com/technology  
+**Corporate provenance:** https://omsitbd.com/provenance  
+**Public evidence index:** https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/EVIDENCE_INDEX.md  
+**Engineering insights:** https://omsitbd.com/insights  
 **Contact:** info@omsitbd.com  
 **Base:** Dhaka, Bangladesh
 
@@ -23,7 +26,7 @@
 The status applies to **OMS IT at the organization level** and is maintained separately from individual learning credentials and product-level claims.
 
 **Public verification record maintained by OMS IT:**  
-[OpenAI Select Partner — Organization-Level Public Record](../OPENAI_SELECT_PARTNER.md)
+[OpenAI Select Partner — Organization-Level Public Record](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md)
 
 OMS IT maintains supporting partner-program records and communications. Restricted Partner Portal information, credentials, internal metrics, and other non-public program material are intentionally not published here.
 
@@ -34,6 +37,8 @@ If an OpenAI-controlled public directory or other authoritative OpenAI public so
 ---
 
 ## Core Engineering Areas
+
+For historical engineering evidence, project boundaries and public references, see the [central public evidence repository](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence). For the issuer's program information, see the [OpenAI Partner Network](https://openai.com/business/partners/) (not an OMS IT-specific listing).
 
 - AI architecture and intelligent systems
 - Applied AI integration and AI-assisted workflows
@@ -83,7 +88,7 @@ Bangladesh citizen-focused digital service and information platform designed to 
 
 BD AI is an independent Bangladesh-focused initiative providing AI-assisted help, verified knowledge and resources, trust and verification, learning/training, project registration, and administration capabilities.
 
-**OMS IT relationship:** Engineering and technical support, including AI, infrastructure, security, maintenance, and related technology work where documented. This technical relationship does not make BD AI a government body or imply OpenAI endorsement of BD AI.
+**OMS IT relationship:** Developed and operated by OMS IT, according to its current organizational identity statement. BD AI remains an independent Bangladesh-focused initiative, not a government body or an official OpenAI service. OMS IT's organization-level partnership does not imply endorsement of BD AI.
 
 ## OMS Nexus
 
@@ -151,7 +156,7 @@ Technical contribution, ownership, operation, partnership, and endorsement are s
 - OMS IT: https://omsitbd.com
 - Technology: https://omsitbd.com/technology
 - Public GitHub organization: https://github.com/Online-Marketing-Service-OMS
-- Public OpenAI Select Partner record: https://github.com/Online-Marketing-Service-OMS/.github/blob/main/OPENAI_SELECT_PARTNER.md
+- Public OpenAI Select Partner record: https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md
 - Engineering organization: https://github.com/oms-organization
 - PoribohonBD: https://poribohonbd.com
 - BD AI: https://bdaihelp.com
