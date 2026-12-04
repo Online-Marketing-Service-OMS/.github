@@ -56,6 +56,25 @@ For historical engineering evidence, project boundaries and public references, s
 
 The projects below are represented here as **public-safe portfolio references**. Some production repositories are private by design. Their inclusion here documents project identity and engineering scope without publishing private source code or restricted implementation material.
 
+## Portfolio delivery status
+
+Status snapshot: 4 December 2026. A public website is not evidence that every feature is complete. Source-level milestones are distinct from production deployment and customer acceptance.
+
+| Project | Current documented stage | Public reference |
+| --- | --- | --- |
+| OMS IT corporate platform | Public website; identity, training and IAT source updates merged; latest deployment not confirmed | [Website](https://omsitbd.com) · [Evidence](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence) |
+| BD AI | Public initiative; operator-identity source milestone merged; latest deployment and human review not confirmed | [Website](https://bdaihelp.com) |
+| PoribohonBD | Public platform; corporate attribution source milestone merged; latest release verification pending | [Website](https://poribohonbd.com) · [Evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
+| NFF Bangladesh | Public website; ongoing platform maintenance; latest publication and full acceptance not verified | [Website](https://nffbd.org) |
+| CitizenBD | Public website; integration and deployment engineering ongoing; final acceptance not verified | [Website](https://citizenbd.net) |
+| OMS Nexus | Active engineering; full release and acceptance not verified | [Website](https://omsnexus.app) |
+| Institute of AI Technology (IAT) | OMS IT education brand; source-level brand milestone merged; planned launch, not a claim of operational accreditation | [OMS IT](https://omsitbd.com) |
+| Secondary Learning Game, Nexora Financial OS, OMS Search Intelligence, AI Book Series | Development, research or editorial initiatives; release status not established | Portfolio descriptions below |
+
+**Completed milestones:** corporate identity and evidence documentation, BD AI operator-identity source reconciliation, PoribohonBD attribution source changes, and IAT brand source integration. These are completed source/documentation milestones, not declarations of full project delivery.
+
+**Completed projects:** a project enters this category only when scope acceptance, release verification and handover are documented. No additional project is declared fully completed in this snapshot without that evidence.
+
 ## PoribohonBD · পথচিত্র
 
 **Category:** Transport Intelligence / Public-Service Technology  
@@ -68,9 +87,9 @@ Bangladesh-focused transport information, safety, journey-intelligence, and mobi
 ## NFF Bangladesh Digital Platform
 
 **Category:** Learning / Membership / Digital Organization Platform  
-**Production:** https://nffbd.org
+**Public site:** https://nffbd.org
 
-Freelancer-focused production platform supporting practical training and skills development alongside membership and digital identity, academy/training workflows, newsroom, digital library, AI assistance, cyber-safety/trust services, and administrative control capabilities.
+Freelancer-focused platform supporting practical training and skills development alongside membership and digital identity, academy/training workflows, newsroom, digital library, AI assistance, cyber-safety/trust services, and administrative control capabilities.
 
 ## CitizenBD
 
@@ -146,7 +165,7 @@ Technical contribution, ownership, operation, partnership, and endorsement are s
 ## Organization & Leadership
 
 **Organization:** Online Marketing Service (OMS IT™)  
-**Founder & Leadership:** MD Mahadi Hasan  
+**Founder & Leadership:** MD Mahadi Hassan  
 **Base:** Dhaka, Bangladesh  
 **Official website:** https://omsitbd.com  
 **Email:** info@omsitbd.com
