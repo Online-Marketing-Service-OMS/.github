@@ -1,4 +1,4 @@
-# OMS IT™ — AI Systems, Software Engineering & Technology
+# OMS IT™ (Online Marketing Service) — AI Engineering in Bangladesh
 
 **Online Marketing Service (OMS IT™)** is a Bangladesh-based AI and software engineering organization building intelligent systems, digital platforms, automation, web/API infrastructure, research-driven products, and security-conscious technology solutions.
 
@@ -11,7 +11,15 @@
 **Public evidence index:** https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/EVIDENCE_INDEX.md  
 **Engineering insights:** https://omsitbd.com/insights  
 **Contact:** info@omsitbd.com  
-**Base:** Dhaka, Bangladesh
+**Base:** Dhaka, Bangladesh  
+**Organization-published founding year:** 2016  
+**Founder & CEO:** [MD Mahadi Hassan](https://omsitbd.com/identity)  
+**Corporate identity and due diligence:** https://omsitbd.com/about  
+**Partner verification:** https://omsitbd.com/openai-partner  
+**Public organization:** https://github.com/Online-Marketing-Service-OMS  
+**Engineering organization:** https://github.com/oms-organization
+
+The two GitHub namespaces serve different purposes: Online-Marketing-Service-OMS is the public corporate evidence profile; oms-organization contains engineering repositories. Both are referenced by OMS IT. Private source remains private.
 
 > This organization profile is a public-safe identity, engineering portfolio, and evidence layer. Production source code, credentials, databases, customer-confidential material, private integrations, restricted partner materials, and sensitive infrastructure remain private.
 
@@ -28,7 +36,7 @@ The status applies to **OMS IT at the organization level** and is maintained sep
 **Public verification record maintained by OMS IT:**  
 [OpenAI Select Partner — Organization-Level Public Record](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md)
 
-OMS IT maintains supporting partner-program records and communications. Restricted Partner Portal information, credentials, internal metrics, and other non-public program material are intentionally not published here.
+OMS IT's public evidence index records Select status communication on 30 September 2026 and a partner validation letter dated 6 October 2026. These are organization-maintained summaries of issuer-originated evidence, not an OpenAI-hosted listing. OMS IT maintains supporting partner-program records and communications. Restricted Partner Portal information, credentials, internal metrics, and other non-public program material are intentionally not published here.
 
 > **Relationship boundary:** OMS IT's OpenAI Select Partner status does not by itself mean that OpenAI has approved, certified, endorsed, sponsored, validated, guaranteed, or operates any individual OMS IT product, BD AI, OMS Nexus, customer project, application, website, service, course, publication, or deliverable.
 
