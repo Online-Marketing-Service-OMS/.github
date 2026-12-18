@@ -9,7 +9,15 @@ We build AI-assisted workflows, web platforms, APIs, and public-service technolo
 
 [Website](https://omsitbd.com/) · [Project portfolio](https://omsitbd.com/projects) · [Public evidence](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence) · [Contact](mailto:info@omsitbd.com)
 
-**OpenAI Select Partner:** Online Marketing Service (OMS IT) is a Select Partner in the OpenAI Partner Network. [See OMS IT’s public record](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md). This status applies to OMS IT, not its products or client projects.
+## OpenAI Select Partner
+
+**Online Marketing Service (OMS IT) is a Select Partner in the OpenAI Partner Network.**
+
+[**View public partner evidence**](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md) · [**Partnerships, BASIS, e-CAB & credentials**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/CREDENTIALS.md)
+
+This is OMS IT’s organization-level status, not an endorsement of its products or client projects.
+
+**Bangladesh industry memberships:** [BASIS](https://saas.basis.org.bd/enlisted-companies?page=86) · [e-CAB membership document](https://omsitbd.com/about).
 
 **Connect:** [LinkedIn · OMS IT](https://www.linkedin.com/in/omsitbd) · [Facebook · Founder](https://www.facebook.com/Mahadi.Verifiedofc) · [YouTube · Founder](https://www.youtube.com/@Mahadi.Verifiedofc) · [WhatsApp · Office](https://wa.me/8801977400400)
 

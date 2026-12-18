@@ -10,6 +10,8 @@ Use this page to find our corporate identity, public project evidence and delive
 | **OpenAI Partner Network status** | [OMS IT’s public evidence record](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md) · [OpenAI Partner Network](https://openai.com/business/partners/) | The first is OMS IT’s company-maintained record. The second describes the issuer’s program, not a listing for OMS IT. |
 | **Privacy, security and responsible AI** | [OMS IT Trust Center](https://omsitbd.com/trust) | Our published practices and policies. This is not an independent audit or certification. |
 
+[**See partnerships, BASIS, e-CAB and professional credentials**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/CREDENTIALS.md)
+
 ## From idea to handover
 
 **Requirements and discovery → Design and architecture → Build → Test → Deploy → Handover**
