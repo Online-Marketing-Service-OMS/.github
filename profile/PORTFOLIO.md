@@ -1,77 +1,253 @@
 # OMS IT · Project Catalogue
 
-Browse public project summaries. Each entry describes the purpose of the work, not a claim of production deployment or client acceptance. Implementation repositories and sensitive material are not part of this catalogue.
+Public summaries of projects and concepts across the OMS IT portfolio. A listing is not proof of launch, customer acceptance, certification, or endorsement. Links point to public pages or evidence only. Source code, customer records, internal documents and credentials are not included.
 
-**Browse:** [Public service & community](#public-service--community) · [Engineering & learning](#engineering--learning) · [Intelligence & media](#intelligence--media)
+**Browse:** [AI & automation](#ai--automation) · [Research, intelligence & security](#research-intelligence--security) · [Public services, education & media](#public-services-education--media) · [Commerce, business & finance](#commerce-business--finance) · [Web, cloud & infrastructure](#web-cloud--infrastructure) · [Apps, design & communications](#apps-design--communications)
 
-## Public service & community
+## AI & automation
 
-### PoribohonBD · পথচিত্র
+### SAHAY
 
-Bangladesh transport information and journey guidance.
+An AI assistance workspace for coordinating everyday tasks and guided workflows.
 
-[Website](https://poribohonbd.com/) · [Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence)
+### Workora AI
 
-### CitizenBD
+A marketplace concept for discovering and coordinating AI-assisted work.
 
-A client project for citizen-service guidance, applications and support.
+### Developer AI
 
-[Website](https://citizenbd.net/)
+An engineering assistant concept for software development workflows.
 
-### NFF Bangladesh
+### OMS AI Nexus
 
-A freelancer learning and membership platform documented in the engineering portfolio.
+An AI workspace for coordinating tools, agents and workflows.
 
-[Public engineering attribution](https://www.nffbd.org/technology-advisor)
+[Public provenance](https://omsitbd.com/provenance)
 
-### BD AI
+### Core Memory
 
-An independent Bangladesh-focused AI help desk initiative, not a government or OpenAI service.
+A knowledge and context layer for finding and reusing project information.
 
-[Website](https://bdaihelp.com/)
+### Core Agent
 
-## Engineering & learning
+An agent foundation for permissioned task execution and workflows.
 
-### OMS IT Corporate Platform
+### OMS AI Foundry
 
-The organization’s public technology portfolio, insights and identity records.
+A workspace for building and operating AI-assisted workflows.
 
-[Website](https://omsitbd.com/) · [Public evidence](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence)
+### ServiceFlow AI OS
 
-### OMS Nexus
+A workflow concept for organizing service requests and follow-up.
 
-An engineering initiative for AI-assisted workflows and product development.
+### OMS CORE / Doc Canvas AI
 
-[Portfolio reference](https://omsitbd.com/provenance)
+A document-centered workspace for creating and organizing knowledge.
 
-### Institute of AI Technology (IAT)
+### My Project Builder
 
-An OMS IT education initiative for applied AI learning and skills development.
+A guided workspace for planning and building digital projects.
 
-[Portfolio reference](https://omsitbd.com/projects)
+## Research, intelligence & security
 
-### Secondary Learning Game
+### Website Checker Atlas
 
-An interactive learning initiative for secondary-level students.
-
-### OMS IT AI Book Series
-
-AI learning guides and applied technical reference material.
-
-## Intelligence & media
-
-### Desher Alo
-
-An editorial workflow case covering drafting, review and publication.
-
-[Case studies](https://omsitbd.com/case-studies)
+Website and company intelligence for reviewing public trust, reputation and technical signals.
 
 ### OMS Search Intelligence
 
-A search and information intelligence initiative.
+Search and research tooling for organizing and reviewing information.
 
-### Nexora Financial OS
+### Visual Doc Core
 
-A finance software initiative. This listing does not represent a financial service or launch claim.
+A document workspace for reading and organizing scanned or image-based material.
 
-[OMS IT website](https://omsitbd.com/) · [Corporate provenance](https://omsitbd.com/provenance)
+### Atlas 360
+
+An intelligence dashboard concept for organizing assessment and research signals.
+
+### Truth Seeker
+
+A media research concept for reviewing and documenting claims.
+
+### Nexus CyberAxis
+
+A defensive cybersecurity platform concept for visibility and review.
+
+### Nexus Health & Science
+
+A health and science learning and research platform concept.
+
+### Nexus TechForge Global
+
+An industrial technology platform for engineering education and project discovery.
+
+## Public services, education & media
+
+### BD AI
+
+Bangladesh-focused AI guidance and education for individuals and organizations.
+
+[Website](https://bdaihelp.com/)
+
+### IAT Bangladesh
+
+AI skills training and learning pathways for students and working professionals.
+
+### CitizenBD
+
+Independent citizen-service guidance and application support. This entry describes OMS IT’s engineering work, not ownership of the service.
+
+[Website](https://citizenbd.net/)
+
+### PoribohonBD
+
+Bangladesh transport information, journey planning and mobility guidance.
+
+[Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence)
+
+### NFF Bangladesh
+
+A digital platform for freelancer learning, membership and support.
+
+[Technology attribution](https://www.nffbd.org/technology-advisor)
+
+### BanglaGPT
+
+A Bangla-first conversational AI initiative.
+
+### Educational Learning Game
+
+Interactive learning activities for secondary-level students.
+
+### Bangla Jobs
+
+A Bangla-friendly job discovery and recruitment concept.
+
+### Desher Alo
+
+A Bangla news platform with an editorial review and publication workflow.
+
+[Case study directory](https://omsitbd.com/case-studies)
+
+### AI Training Books
+
+AI learning guides and technical reference books.
+
+### Bengal AI Mission Desk
+
+A proposed help desk for Bangla-first AI adoption and support.
+
+### TypingMasterBD
+
+A typing and digital learning website.
+
+[Website](https://typingmasterbd.com/)
+
+## Commerce, business & finance
+
+### CommerceOS
+
+Storefront and operations tools for managing commerce workflows.
+
+### Dhaka Commerce
+
+A digital commerce platform concept for retailers in Dhaka.
+
+### Business Hub Connect
+
+A collaboration concept for connecting business opportunities and teams.
+
+### OMS Nexus Business Desk
+
+An operations workspace for onboarding, relationships and project coordination.
+
+### BiliPay
+
+A payments software concept. This entry does not offer payment processing.
+
+### Nexora Financial
+
+A finance software concept. Its relationship to Nexus Financial Global is under review.
+
+### BanglaPay Gateway
+
+A payments integration concept. No live gateway or provider approval is claimed.
+
+### Nexus Financial Global
+
+A financial education and research initiative. Its relationship to Nexora Financial is under review.
+
+## Web, cloud & infrastructure
+
+### OMS API SaaS
+
+A platform concept for organizing APIs, integrations and metered services.
+
+### OMS Demo Hub
+
+A gallery concept for demonstrating website designs and patterns.
+
+### OMS SoftCore
+
+A reusable foundation for building software services and APIs.
+
+### Vision IT
+
+A digital-platform portfolio entry. Public scope and affiliation have not been confirmed.
+
+### OMS IT Corporate Platform
+
+OMS IT’s corporate website, technology portfolio and public verification material.
+
+[Website](https://omsitbd.com/)
+
+### OMS TechDrive
+
+A business technology project; public product scope needs verification.
+
+### OMS Infra Command
+
+An infrastructure operations concept for managing system health and work queues.
+
+### Personal Portfolio Websites
+
+Design and development of portfolio websites. Individual client names and files are not included.
+
+### Your Website Hub
+
+A guided website creation and management concept.
+
+### OMNEXA HOST
+
+A domains, hosting and cloud-services concept.
+
+## Apps, design & communications
+
+### Bethi Gallery
+
+A visual gallery concept for showcasing creative work.
+
+### BanglaMail / Nexora IdentY
+
+A communications workspace concept; final public branding is under review.
+
+### Nexora Social
+
+A workspace concept for authorized social media and agency operations.
+
+### Nexus Remote
+
+A unified remote-control app concept for supported devices.
+
+### KothaLikhi
+
+A Bangla and English typing and keyboard initiative with voice input as a design goal.
+
+### Nexus Store
+
+An application marketplace concept for discovery, publishing and distribution.
+
+---
+
+[Website](https://omsitbd.com/) · [Corporate provenance](https://omsitbd.com/provenance) · [Contact](https://omsitbd.com/contact)
