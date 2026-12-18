@@ -13,6 +13,14 @@ We build AI-assisted workflows, web platforms, APIs, and public-service technolo
 
 [Official contact directory](https://omsitbd.com/contact)
 
+## Start here
+
+[**Explore 54 projects**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md) · [**Verify our work**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/VERIFY.md) · [**See how we build**](https://omsitbd.com/how-we-build) · [**Contact OMS IT**](https://omsitbd.com/contact)
+
+**Requirements → Design → Build → Test → Deploy → Handover**
+
+[Case studies](https://omsitbd.com/case-studies) · [Trust Center](https://omsitbd.com/trust)
+
 ## Featured work
 
 | Project | What it shows | Explore |
@@ -20,8 +28,6 @@ We build AI-assisted workflows, web platforms, APIs, and public-service technolo
 | **PoribohonBD · পথচিত্র** | Bangladesh transport information and mobility engineering | [Website](https://poribohonbd.com/) · [Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
 | **BD AI** | An independent, Bangladesh-focused AI help desk initiative | [Website](https://bdaihelp.com/) |
 | **OMS IT Public Evidence** | Corporate identity, engineering records, and verification references | [Evidence index](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/EVIDENCE_INDEX.md) |
-
-[Browse all 54 project summaries →](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md)
 
 ## Engineering focus
 
