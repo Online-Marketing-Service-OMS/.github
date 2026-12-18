@@ -1,3 +1,5 @@
+![OMS IT | AI engineering, software and digital infrastructure | Dhaka, Bangladesh](https://raw.githubusercontent.com/Online-Marketing-Service-OMS/.github/main/profile/assets/oms-it-cover.svg)
+
 # OMS IT™ · Online Marketing Service
 
 **AI engineering, software & digital infrastructure**  
@@ -20,6 +22,12 @@ We build AI-assisted workflows, web platforms, APIs, and public-service technolo
 **Requirements → Design → Build → Test → Deploy → Handover**
 
 [Case studies](https://omsitbd.com/case-studies) · [Trust Center](https://omsitbd.com/trust)
+
+## Follow & contribute
+
+[**Community guide**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/COMMUNITY.md) · [**Public updates**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/UPDATES.md) · [**Suggest a documentation correction**](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/issues)
+
+Follow the organization for public work, or watch the evidence repositories for updates. For partnerships or project inquiries, use the [official contact page](https://omsitbd.com/contact).
 
 ## Featured work
 
