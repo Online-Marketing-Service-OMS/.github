@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220" role="img" aria-labelledby="title desc">
+<title id="title">OMS IT — Online Marketing Service</title>
+<desc id="desc">AI engineering, software and digital infrastructure. Dhaka, Bangladesh.</desc>
+<defs>
+  <linearGradient id="base"><stop stop-color="#06132C"/><stop offset="1" stop-color="#16265A"/></linearGradient>
+  <linearGradient id="trail"><stop stop-color="#24DFCA"/><stop offset=".55" stop-color="#47A3F9"/><stop offset="1" stop-color="#A385FF"/></linearGradient>
+</defs>
+<rect width="920" height="220" rx="24" fill="url(#base)"/>
+<rect x="0" y="212" width="920" height="8" rx="4" fill="url(#trail)"/>
+<g fill="none" stroke="url(#trail)" opacity=".74">
+  <path d="M632 150 703 68 770 131 838 52M703 68 811 101 871 157M650 49 703 68 729 174 770 131 871 157M811 101 838 52" stroke-width="2"/>
+  <circle cx="768" cy="110" r="90" opacity=".2"/>
+  <circle cx="768" cy="110" r="66" opacity=".2"/>
+</g>
+<g fill="#80FFF0"><circle cx="632" cy="150" r="4"/><circle cx="650" cy="49" r="3"/><circle cx="703" cy="68" r="6"/><circle cx="770" cy="131" r="5"/><circle cx="838" cy="52" r="6"/><circle cx="871" cy="157" r="4"/></g>
+<g fill="#AC9AFF"><circle cx="811" cy="101" r="5"/><circle cx="729" cy="174" r="4"/></g>
+<g font-family="system-ui,Segoe UI,sans-serif">
+  <text x="38" y="39" fill="#91F8E6" font-size="16" letter-spacing="2.4" font-weight="700">DHAKA, BANGLADESH</text>
+  <text x="36" y="108" fill="white" font-size="62" font-weight="800">OMS IT</text>
+  <text x="40" y="147" fill="#F3F6FF" font-size="25" font-weight="680">Online Marketing Service</text>
+  <text x="40" y="181" fill="#CDD9F6" font-size="20">AI engineering · Software · Digital infrastructure</text>
+</g>
+</svg>
