@@ -7,7 +7,7 @@ Dhaka, Bangladesh
 
 We build AI-assisted workflows, web platforms, APIs, and public-service technology.
 
-[Website](https://omsitbd.com/) · [Project portfolio](https://omsitbd.com/projects) · [Public evidence](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence) · [Contact](mailto:info@omsitbd.com)
+[Website](https://omsitbd.com/) · [Project portfolio](https://omsitbd.com/projects) · [Public evidence](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence) · [**Work with OMS IT**](#work-with-oms-it)
 
 ## OpenAI Select Partner
 
@@ -21,7 +21,13 @@ This is OMS IT’s organization-level status, not an endorsement of its products
 
 **Connect:** [LinkedIn · OMS IT](https://www.linkedin.com/in/omsitbd) · [Facebook · Founder](https://www.facebook.com/Mahadi.Verifiedofc) · [YouTube · Founder](https://www.youtube.com/@Mahadi.Verifiedofc) · [WhatsApp · Office](https://wa.me/8801977400400)
 
-[Official contact directory](https://omsitbd.com/contact)
+## Work with OMS IT
+
+Need an AI integration, an API, a web platform, or a better workflow? Tell us what you are trying to build or fix.
+
+[**Discuss your project**](https://omsitbd.com/contact) · [**WhatsApp the office**](https://wa.me/8801977400400) · [**Email OMS IT**](mailto:info@omsitbd.com?subject=Project%20inquiry%20via%20GitHub)
+
+Start with the problem, what is already in place, and your preferred timeline. Please do not send passwords or confidential files in the first message.
 
 ## Start here
 
