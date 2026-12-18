@@ -9,6 +9,10 @@ We build AI-assisted workflows, web platforms, APIs, and public-service technolo
 
 **OpenAI Select Partner:** Online Marketing Service (OMS IT) is a Select Partner in the OpenAI Partner Network. [See OMS IT’s public record](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md). This status applies to OMS IT, not its products or client projects.
 
+**Connect:** [LinkedIn · OMS IT](https://www.linkedin.com/in/omsitbd) · [Facebook · Founder](https://www.facebook.com/Mahadi.Verifiedofc) · [YouTube · Founder](https://www.youtube.com/@Mahadi.Verifiedofc) · [WhatsApp · Office](https://wa.me/8801977400400)
+
+[Official contact directory](https://omsitbd.com/contact)
+
 ## Featured work
 
 | Project | What it shows | Explore |
@@ -16,6 +20,8 @@ We build AI-assisted workflows, web platforms, APIs, and public-service technolo
 | **PoribohonBD · পথচিত্র** | Bangladesh transport information and mobility engineering | [Website](https://poribohonbd.com/) · [Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
 | **BD AI** | An independent, Bangladesh-focused AI help desk initiative | [Website](https://bdaihelp.com/) |
 | **OMS IT Public Evidence** | Corporate identity, engineering records, and verification references | [Evidence index](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/EVIDENCE_INDEX.md) |
+
+[Browse the project catalogue →](./PORTFOLIO.md)
 
 ## Engineering focus
 
