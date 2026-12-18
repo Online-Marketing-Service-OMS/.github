@@ -25,7 +25,7 @@ We build AI-assisted workflows, web platforms, APIs, and public-service technolo
 
 | Project | What it shows | Explore |
 | --- | --- | --- |
-| **PoribohonBD · পথচিত্র** | Bangladesh transport information and mobility engineering | [Website](https://poribohonbd.com/) · [Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
+| **PoribohonBD · পথচিত্র** | Bangladesh transport information and mobility engineering | [Featured case study](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORIBOHONBD-CASE-STUDY.md) · [Website](https://poribohonbd.com/) · [Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
 | **BD AI** | An independent, Bangladesh-focused AI help desk initiative | [Website](https://bdaihelp.com/) |
 | **OMS IT Public Evidence** | Corporate identity, engineering records, and verification references | [Evidence index](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/EVIDENCE_INDEX.md) |
 
