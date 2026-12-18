@@ -21,7 +21,7 @@ We build AI-assisted workflows, web platforms, APIs, and public-service technolo
 | **BD AI** | An independent, Bangladesh-focused AI help desk initiative | [Website](https://bdaihelp.com/) |
 | **OMS IT Public Evidence** | Corporate identity, engineering records, and verification references | [Evidence index](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/EVIDENCE_INDEX.md) |
 
-[Browse the project catalogue →](./PORTFOLIO.md)
+[Browse all 54 project summaries →](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md)
 
 ## Engineering focus
 
