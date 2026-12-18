@@ -1,4 +1,38 @@
-# OMS IT™ (Online Marketing Service) — AI Engineering in Bangladesh
+# OMS IT™ · Online Marketing Service
+
+**AI engineering, software & digital infrastructure**  
+Dhaka, Bangladesh
+
+We build AI-assisted workflows, web platforms, APIs, and public-service technology.
+
+[Website](https://omsitbd.com/) · [Project portfolio](https://omsitbd.com/projects) · [Public evidence](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence) · [Contact](mailto:info@omsitbd.com)
+
+**OpenAI Select Partner:** Online Marketing Service (OMS IT) is a Select Partner in the OpenAI Partner Network. [See OMS IT’s public record](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md). This status applies to OMS IT, not its products or client projects.
+
+**Connect:** [LinkedIn · OMS IT](https://www.linkedin.com/in/omsitbd) · [Facebook · Founder](https://www.facebook.com/Mahadi.Verifiedofc) · [YouTube · Founder](https://www.youtube.com/@Mahadi.Verifiedofc) · [WhatsApp · Office](https://wa.me/8801977400400)
+
+[Official contact directory](https://omsitbd.com/contact)
+
+## Featured work
+
+| Project | What it shows | Explore |
+| --- | --- | --- |
+| **PoribohonBD · পথচিত্র** | Bangladesh transport information and mobility engineering | [Website](https://poribohonbd.com/) · [Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
+| **BD AI** | An independent, Bangladesh-focused AI help desk initiative | [Website](https://bdaihelp.com/) |
+| **OMS IT Public Evidence** | Corporate identity, engineering records, and verification references | [Evidence index](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/EVIDENCE_INDEX.md) |
+
+[Browse all 54 project summaries →](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md)
+
+## Engineering focus
+
+`AI agents & workflows` · `LLM integration & RAG` · `Full-stack engineering` · `APIs & automation` · `Data & search` · `Security-conscious design`
+
+[Engineering capabilities](https://omsitbd.com/technology) · [Technical writing](https://omsitbd.com/insights) · [Engineering organization](https://github.com/oms-organization)
+
+<details>
+<summary><strong>More projects, delivery notes, and organization records</strong></summary>
+
+## Organization profile and evidence
 
 **Online Marketing Service (OMS IT™)** is a Bangladesh-based AI and software engineering organization building intelligent systems, digital platforms, automation, web/API infrastructure, research-driven products, and security-conscious technology solutions.
 
@@ -60,7 +94,7 @@ For historical engineering evidence, project boundaries and public references, s
 
 ---
 
-# Selected Project & Engineering Portfolio
+## Selected Project & Engineering Portfolio
 
 The projects below are represented here as **public-safe portfolio references**. Some production repositories are private by design. Their inclusion here documents project identity and engineering scope without publishing private source code or restricted implementation material.
 
@@ -194,3 +228,5 @@ Technical contribution, ownership, operation, partnership, and endorsement are s
 ---
 
 © OMS IT™ — Online Marketing Service
+
+</details>
