@@ -14,6 +14,14 @@ OMS IT’s corporate website, technology portfolio and public verification mater
 - [Website](https://omsitbd.com/) — Published site/reference
 - [Project page](https://omsitbd.com/projects) — Public reference or evidence
 
+### Published learning references
+
+- [AI Governance](https://omsitbd.com/ai-governance) — Public educational guide
+- [AI Strategy](https://omsitbd.com/ai-strategy) — Public educational guide
+- [AI Ethics Framework](https://omsitbd.com/ai-ethics-framework) — Public educational guide
+
+These educational articles are published public material, not evidence of accreditation or staffed service availability.
+
 ## Next development milestone
 
 Keep official identity, portfolio, founder and contact references current and cross-linked.

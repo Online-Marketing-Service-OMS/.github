@@ -13,6 +13,14 @@ Independent Bangladesh-focused AI guidance and education initiative; OMS IT prov
 
 - [Website](https://bdaihelp.com/) — Published site/reference
 
+### Published learning references
+
+- [AI Governance](https://bdaihelp.com/learn/ai-governance) — Public educational guide
+- [AI Strategy](https://bdaihelp.com/learn/ai-strategy) — Public educational guide
+- [AI Ethics Framework](https://bdaihelp.com/learn/ai-ethics-framework) — Public educational guide
+
+These educational articles are published public material, not evidence of accreditation or staffed service availability.
+
 ## Next development milestone
 
 Continue the independent initiative’s source verification and supervised help desk launch readiness.
