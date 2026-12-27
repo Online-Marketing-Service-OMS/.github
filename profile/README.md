@@ -29,6 +29,10 @@ Need an AI integration, an API, a web platform, or a better workflow? Tell us wh
 
 Start with the problem, what is already in place, and your preferred timeline. Please do not send passwords or confidential files in the first message.
 
+## Connected OMS IT ecosystem
+
+[**Public channel and website directory**](./CONNECT.md) · [**Project demo roadmap**](./DEMO-ROADMAP.md)
+
 ## Start here
 
 [**Explore 71 projects**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md) · [**Verify our work**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/VERIFY.md) · [**See how we build**](https://omsitbd.com/how-we-build) · [**Contact OMS IT**](https://omsitbd.com/contact)
