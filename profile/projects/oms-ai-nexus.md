@@ -26,7 +26,8 @@ This is a proposed next step, not a completed feature or a promise of delivery. 
 - [Company and engineering capabilities](https://omsitbd.com/technology)
 - [Founder and organization identity](https://omsitbd.com/identity)
 - [Public project portfolio](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md)
-- [Official YouTube channel](https://www.youtube.com/@OMSITOfficial)
+- [Official YouTube channel](https://www.youtube.com/channel/UCJqYHKWN6znA3ABOAgprKcA)
+- [Official OMS IT Facebook page](https://www.facebook.com/trusted.oneline.marketing)
 - [Organization-level OpenAI Select Partner evidence](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md)
 - [BD AI — independent AI initiative](https://bdaihelp.com/)
 
