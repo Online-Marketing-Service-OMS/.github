@@ -1,9 +1,10 @@
 # Public demo readiness roadmap
 
-71 project briefs are available; 16 have public references. A brief is not a live application. The following 59 lack a published project website or demo in this catalogue; identity/case-study references may still exist.
+72 project briefs are available; 17 have public references. A brief is not a live application. The following 60 lack a published project website or demo in this catalogue; identity/case-study references may still exist.
 
 | Project | Current stage | Next public-safe deliverable |
 |---|---|---|
+| [OMS TenderLens](./projects/oms-tenderlens.md) | Public source prototype · hosted demo pending | Verify a genuine hosted static demo; public source exists, no AWS deployment claimed. |
 | [SAHAY](./projects/sahay.md) | Development | Build a permissioned voice-and-task prototype with opt-in reminders and a clear approval flow. |
 | [Workora AI](./projects/workora-ai.md) | Development / concept | Validate a focused assistant workflow with sample input, explicit user permission and reviewable output. |
 | [Developer AI](./projects/developer-ai.md) | Development / concept | Validate a focused assistant workflow with sample input, explicit user permission and reviewable output. |
