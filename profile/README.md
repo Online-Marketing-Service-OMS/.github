@@ -81,10 +81,10 @@ Follow the organization for public work, or watch the evidence repositories for 
 **Engineering insights:** https://omsitbd.com/insights  
 **Contact:** info@omsitbd.com  
 **Base:** Dhaka, Bangladesh  
-**Organization-published founding year:** 2016  
+**Published history:** Digital-services work began in 2016; the [corporate founder timeline](https://omsitbd.com/about) records OMS IT’s foundation in 2019. This is not a statement of legal registration date.  
 **Founder & CEO:** [MD Mahadi Hassan](https://omsitbd.com/identity)  
 **Corporate identity and due diligence:** https://omsitbd.com/about  
-**Partner verification:** https://omsitbd.com/openai-partner  
+**Partner verification:** https://omsitbd.com/openai-partnership  
 **Public organization:** https://github.com/Online-Marketing-Service-OMS  
 **Engineering organization:** https://github.com/oms-organization
 
