@@ -7,11 +7,17 @@
 
 ## About the project
 
-Retail AI assistant demo with customer counter, inventory, cash and credit approval, owner dashboard, and receipt printing; future payment/robot integration.
+Retail AI assistant prototype with fictional stock, customer counter, credit approval and receipt workflow; a separate reliability lab uses a local classifier and Future AGI SDK.
 
 ## Explore
 
-- [Open demo](https://nexus-voicedesk-oms.onrender.com/shop) — Public preview or demonstration
+- [Shop demo](https://nexus-voicedesk-oms.onrender.com/shop) — fictional retail workflow
+- [Reliability lab](https://nexus-voicedesk-oms.onrender.com/reliability) — public read-only retail agent demo
+- [Public evaluation source](https://github.com/oms-organization/nexus-voicedesk/tree/main/future_agi_demo)
+- [Presentation PDF](https://github.com/oms-organization/nexus-voicedesk/blob/main/future_agi_demo/Nexus-ShopMate-Presentation.pdf)
+
+### Reliability evidence — 27 December 2026
+The local multilingual Naive Bayes classifier is tested with Future AGI's official Agent Learning Kit against 17 synthetic retail scenarios. Baseline: 16/17; corrected opening-hours failure: 17/17 on retest. A deliberate wrong-price control was detected. Results are recorded offline SDK evaluations, not a production accuracy claim or cloud evaluation dashboard. No live LLM, real merchant transaction, payment or telephone integration is claimed.
 
 ## Next development milestone
 

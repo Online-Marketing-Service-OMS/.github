@@ -14,7 +14,7 @@ From Dhaka, Bangladesh, OMS IT builds AI-powered software, automation, business 
 
 | Project | Short description | Current stage | Explore |
 |---|---|---|---|
-| [**Nexus ShopMate**](./projects/nexus-shopmate.md) | Retail AI assistant demo with customer counter, inventory, cash and credit approval, owner dashboard, and receipt printing; future payment/robot integration. | Public prototype | [Open demo](https://nexus-voicedesk-oms.onrender.com/shop) |
+| [**Nexus ShopMate**](./projects/nexus-shopmate.md) | Retail AI assistant prototype with fictional stock, customer counter, credit approval and receipt workflow; a separate reliability lab uses a local classifier and Future AGI SDK. | Public prototype | [Shop demo](https://nexus-voicedesk-oms.onrender.com/shop) · [Reliability lab](https://nexus-voicedesk-oms.onrender.com/reliability) · [Presentation](https://github.com/oms-organization/nexus-voicedesk/blob/main/future_agi_demo/Nexus-ShopMate-Presentation.pdf) |
 | [**Nexus VoiceDesk**](./projects/nexus-voicedesk.md) | Bangla-first merchant voice receptionist; public text/optional browser speech prototype with Twilio ConversationRelay integration code; real phone testing pending. | Public prototype | [Open demo](https://nexus-voicedesk-oms.onrender.com/) · [Public GitHub](https://github.com/oms-organization/nexus-voicedesk) |
 | [**OMS CivicBridge**](./projects/oms-civicbridge.md) | Public-service navigator for Bangladesh with source-linked guidance and agent-readable discovery manifest; model and submission testing pending. | Public prototype | [Open demo](https://civicbridge-local.pages.dev/) |
 | [**Nexus Global Help**](./projects/nexus-global-help.md) | Multilingual digital assistance and human-support platform; public preview, backend and feature readiness not asserted. | Public preview | [Open preview](https://nexus-global-help.pages.dev/) |
@@ -92,7 +92,7 @@ From Dhaka, Bangladesh, OMS IT builds AI-powered software, automation, business 
 
 | Project | Short description | Current stage | Explore |
 |---|---|---|---|
-| [**Nexus ShopMate**](./projects/nexus-shopmate.md) | Retail AI assistant demo with customer counter, inventory, cash and credit approval, owner dashboard, and receipt printing; future payment/robot integration. | Public prototype | [Open demo](https://nexus-voicedesk-oms.onrender.com/shop) |
+| [**Nexus ShopMate**](./projects/nexus-shopmate.md) | Retail AI assistant prototype with fictional stock, customer counter, credit approval and receipt workflow; a separate reliability lab uses a local classifier and Future AGI SDK. | Public prototype | [Shop demo](https://nexus-voicedesk-oms.onrender.com/shop) · [Reliability lab](https://nexus-voicedesk-oms.onrender.com/reliability) · [Presentation](https://github.com/oms-organization/nexus-voicedesk/blob/main/future_agi_demo/Nexus-ShopMate-Presentation.pdf) |
 | [**BMMIS**](./projects/bmmis.md) | Business Management & Monitoring Information System for internal operations, HR, finance and reporting. | Internal use · OMS IT case study | [Case study](https://omsitbd.com/case-studies) |
 | [**CommerceOS**](./projects/commerceos.md) | Retail and commerce operations software for storefront, product and business workflows. | Development | Not published |
 | [**Dhaka Commerce**](./projects/dhaka-commerce.md) | A digital commerce platform concept for retailers in Dhaka. | Development / concept | Not published |

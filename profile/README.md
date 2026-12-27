@@ -51,7 +51,7 @@ Follow the organization for public work, or watch the evidence repositories for 
 
 | Project | What it shows | Explore |
 | --- | --- | --- |
-| **Nexus ShopMate** | Public retail assistant prototype: inventory, credit approval and receipt workflow | [Live demo](https://nexus-voicedesk-oms.onrender.com/shop) |
+| **Nexus ShopMate** | Public fictional retail workflow and tested reliability pilot | [Shop demo](https://nexus-voicedesk-oms.onrender.com/shop) · [Reliability lab](https://nexus-voicedesk-oms.onrender.com/reliability) |
 | **Nexus VoiceDesk** | Bangla merchant receptionist prototype; telephone integration testing pending | [Live demo](https://nexus-voicedesk-oms.onrender.com/) |
 | **OMS CivicBridge** | Source-linked public-service navigator prototype | [Live demo](https://civicbridge-local.pages.dev/) |
 | **PoribohonBD · পথচিত্র** | Bangladesh transport information and mobility engineering | [Featured case study](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORIBOHONBD-CASE-STUDY.md) · [Website](https://poribohonbd.com/) · [Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
