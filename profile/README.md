@@ -19,7 +19,7 @@ This is OMS IT’s organization-level status, not an endorsement of its products
 
 **Bangladesh industry memberships:** [BASIS](https://saas.basis.org.bd/enlisted-companies?page=86) · [e-CAB membership document](https://omsitbd.com/about).
 
-**Connect:** [Facebook · MD Mahadi Hassan (Founder)](https://www.facebook.com/Mahadi.Verifiedofc) · [YouTube · OMS IT Official](https://www.youtube.com/channel/UCJqYHKWN6znA3ABOAgprKcA) · [WhatsApp · Office](https://wa.me/8801977400400)
+**Connect:** [Facebook · OMS IT Official](https://www.facebook.com/trusted.oneline.marketing) · [Facebook · MD Mahadi Hassan (Founder)](https://www.facebook.com/Mahadi.Verifiedofc) · [YouTube · OMS IT Official](https://www.youtube.com/channel/UCJqYHKWN6znA3ABOAgprKcA) · [WhatsApp · Office](https://wa.me/8801977400400)
 
 ## Work with OMS IT
 
