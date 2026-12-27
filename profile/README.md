@@ -19,7 +19,7 @@ This is OMS IT’s organization-level status, not an endorsement of its products
 
 **Bangladesh industry memberships:** [BASIS](https://saas.basis.org.bd/enlisted-companies?page=86) · [e-CAB membership document](https://omsitbd.com/about).
 
-**Connect:** [LinkedIn · OMS IT](https://www.linkedin.com/in/omsitbd) · [Facebook · Founder](https://www.facebook.com/Mahadi.Verifiedofc) · [YouTube · Founder](https://www.youtube.com/@Mahadi.Verifiedofc) · [WhatsApp · Office](https://wa.me/8801977400400)
+**Connect:** [LinkedIn · OMS IT](https://www.linkedin.com/in/omsitbd) · [Facebook · Founder](https://www.facebook.com/Mahadi.Verifiedofc) · [YouTube · OMS IT Official](https://www.youtube.com/@OMSITOfficial) · [YouTube · Founder](https://www.youtube.com/@Mahadi.Verifiedofc) · [WhatsApp · Office](https://wa.me/8801977400400)
 
 ## Work with OMS IT
 
@@ -31,7 +31,7 @@ Start with the problem, what is already in place, and your preferred timeline. P
 
 ## Start here
 
-[**Explore 54 projects**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md) · [**Verify our work**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/VERIFY.md) · [**See how we build**](https://omsitbd.com/how-we-build) · [**Contact OMS IT**](https://omsitbd.com/contact)
+[**Explore 71 projects**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORTFOLIO.md) · [**Verify our work**](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/VERIFY.md) · [**See how we build**](https://omsitbd.com/how-we-build) · [**Contact OMS IT**](https://omsitbd.com/contact)
 
 **Requirements → Design → Build → Test → Deploy → Handover**
 
@@ -47,6 +47,9 @@ Follow the organization for public work, or watch the evidence repositories for 
 
 | Project | What it shows | Explore |
 | --- | --- | --- |
+| **Nexus ShopMate** | Public retail assistant prototype: inventory, credit approval and receipt workflow | [Live demo](https://nexus-voicedesk-oms.onrender.com/shop) |
+| **Nexus VoiceDesk** | Bangla merchant receptionist prototype; telephone integration testing pending | [Live demo](https://nexus-voicedesk-oms.onrender.com/) |
+| **OMS CivicBridge** | Source-linked public-service navigator prototype | [Live demo](https://civicbridge-local.pages.dev/) |
 | **PoribohonBD · পথচিত্র** | Bangladesh transport information and mobility engineering | [Featured case study](https://github.com/Online-Marketing-Service-OMS/.github/blob/main/profile/PORIBOHONBD-CASE-STUDY.md) · [Website](https://poribohonbd.com/) · [Public evidence](https://github.com/oms-organization/poribohon-bd-public-evidence) |
 | **BD AI** | An independent, Bangladesh-focused AI help desk initiative | [Website](https://bdaihelp.com/) |
 | **OMS IT Public Evidence** | Corporate identity, engineering records, and verification references | [Evidence index](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/EVIDENCE_INDEX.md) |
