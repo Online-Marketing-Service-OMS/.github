@@ -7,15 +7,15 @@
 
 ## About the project
 
-Bangla-first intelligence workspace with a free-access objective; original product restoration and usage-limit acceptance pending.
+Bangla-first standalone AI initiative and locally tested writing, language, voice and conversation interfaces; hosted AI and launch acceptance pending.
 
 ## Explore
 
-[BD AI initiatives catalogue](https://bdaihelp.com/initiatives) describes BanglaGPT and its intended capabilities. This is a public reference, not a deployed BanglaGPT assistant. Real model responses, free-use limits and original workspace acceptance remain unverified.
+[BD AI initiatives catalogue](https://bdaihelp.com/initiatives) describes BanglaGPT and its intended capabilities. This is a public reference, not a deployed BanglaGPT assistant. The original source was recovered and a standalone review candidate was tested locally. Hosted model responses, account and free-use limits remain unverified.
 
 ## Next development milestone
 
-Restore and verify the original BanglaGPT workspace and authorized usage limits; connect the verified entry to independent BD AI. The public catalogue description is not a working demo.
+Complete isolated hosted account, model, Voice and usage-limit acceptance before launch. The standalone review candidate is locally tested; the BD AI catalogue is a reference, not a working hosted demo.
 
 This is a proposed next step, not a completed feature or a promise of delivery. Public websites and prototypes do not establish full production readiness.
 
