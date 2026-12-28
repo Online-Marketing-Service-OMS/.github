@@ -3,19 +3,19 @@
 [**All projects**](../PORTFOLIO.md) · [**OMS IT**](https://omsitbd.com/) · [**Contact**](https://omsitbd.com/contact)
 
 **Category:** Public services, education & media  
-**Current documented stage:** Development / concept
+**Current documented stage:** In development · BD AI initiative reference
 
 ## About the project
 
-A Bangla-first conversational AI initiative.
+Bangla-first intelligence workspace with a free-access objective; original product restoration and usage-limit acceptance pending.
 
 ## Explore
 
-No verified public demo or project-specific website is listed yet. This brief is an introduction, not a running application.
+[BD AI initiatives catalogue](https://bdaihelp.com/initiatives) describes BanglaGPT and its intended capabilities. This is a public reference, not a deployed BanglaGPT assistant. Real model responses, free-use limits and original workspace acceptance remain unverified.
 
 ## Next development milestone
 
-Validate a public-safe information or learning workflow against reviewed sources; avoid implying institutional authorization.
+Restore and verify the original BanglaGPT workspace and authorized usage limits; connect the verified entry to independent BD AI. The public catalogue description is not a working demo.
 
 This is a proposed next step, not a completed feature or a promise of delivery. Public websites and prototypes do not establish full production readiness.
 
@@ -32,4 +32,4 @@ This is a proposed next step, not a completed feature or a promise of delivery. 
 
 OMS IT's organization-level partner status is not a product endorsement. Third-party and independent initiatives are shown for documented engineering relationships, not ownership. No private source, customer documents, or credentials are included.
 
-*Updated: 27 December 2026.*
+*Updated: 28 December 2026.*

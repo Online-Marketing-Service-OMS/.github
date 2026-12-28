@@ -1,6 +1,6 @@
 # Public demo readiness roadmap
 
-72 project briefs are available; 17 have public references. A brief is not a live application. The following 60 lack a published project website or demo in this catalogue; identity/case-study references may still exist.
+72 project briefs are available; 18 have public references. A brief is not a live application. The following 60 lack a published project website or demo in this catalogue; identity/case-study references may still exist.
 
 | Project | Current stage | Next public-safe deliverable |
 |---|---|---|
@@ -23,7 +23,7 @@
 | [Nexus TechForge Global](./projects/nexus-techforge-global.md) | Development / concept | Build a sample workflow with traceable sources or synthetic records and clear limitations. |
 | [IAT Bangladesh](./projects/iat-bangladesh.md) | Launch preparation | Publish confirmed curriculum, readiness and contact details only after educational launch checks. |
 | [NFF Bangladesh](./projects/nff-bangladesh.md) | Public technology attribution | Keep verified independent technology-advisory attribution distinct from organizational ownership. |
-| [BanglaGPT](./projects/banglagpt.md) | Development / concept | Validate a public-safe information or learning workflow against reviewed sources; avoid implying institutional authorization. |
+| [BanglaGPT](./projects/banglagpt.md) | In development · BD AI initiative reference | Restore and verify the original BanglaGPT workspace and authorized usage limits; connect the verified entry to independent BD AI. The public catalogue description is not a working demo. |
 | [OMS EduQuest / Educational Learning Game](./projects/oms-eduquest-educational-learning-game.md) | Prototype development | Run an age-appropriate playable learning prototype with measurable feedback, without collecting unnecessary student data. |
 | [Bangla Jobs](./projects/bangla-jobs.md) | Development / concept | Validate a public-safe information or learning workflow against reviewed sources; avoid implying institutional authorization. |
 | [Desher Alo](./projects/desher-alo.md) | Development | Validate a public-safe information or learning workflow against reviewed sources; avoid implying institutional authorization. |
